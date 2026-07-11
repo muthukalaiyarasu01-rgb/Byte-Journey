@@ -1,0 +1,100 @@
+                          +----------------------+
+                          |       STUDENTS       |
+                          +----------------------+
+                          | student_id (PK)      |
+                          | full_name            |
+                          | register_no          |
+                          | department           |
+                          | year                 |
+                          | email                |
+                          | phone                |
+                          | password             |
+                          +----------------------+
+                                   |
+                                   | 1
+                                   |
+                                   | M
+                          +----------------------+
+                          |   REGISTRATIONS      |
+                          +----------------------+
+                          | registration_id (PK) |
+                          | student_id (FK)      |
+                          | event_id (FK)        |
+                          | payment_status       |
+                          | status               |
+                          | qr_code              |
+                          | registered_date      |
+                          +----------------------+
+                                   |
+                                   | M
+                                   |
+                                   | 1
+                          +----------------------+
+                          |        EVENTS        |
+                          +----------------------+
+                          | event_id (PK)        |
+                          | title                |
+                          | category             |
+                          | description          |
+                          | date                 |
+                          | time                 |
+                          | venue                |
+                          | fee                  |
+                          | seats                |
+                          | image                |
+                          +----------------------+
+                                   |
+                                   | 1
+                                   |
+                                   | M
+                          +----------------------+
+                          |      FEEDBACK        |
+                          +----------------------+
+                          | feedback_id (PK)     |
+                          | student_id (FK)      |
+                          | event_id (FK)        |
+                          | rating               |
+                          | comments             |
+                          | created_at           |
+                          +----------------------+
+
+
+                          +----------------------+
+                          |        ADMIN         |
+                          +----------------------+
+                          | admin_id (PK)        |
+                          | username             |
+                          | password             |
+                          | email                |
+                          +----------------------+
+                                   |
+                                   | Manages
+                                   |
+              +--------------------+--------------------+
+              |                    |                    |
+              |                    |                    |
+      +---------------+    +---------------+    +---------------+
+      |    EVENTS     |    |   STUDENTS    |    |REGISTRATIONS  |
+      +---------------+    +---------------+    +---------------+
+
+
+                          +----------------------+
+                          |   ANNOUNCEMENTS      |
+                          +----------------------+
+                          | announcement_id(PK)  |
+                          | title                |
+                          | description          |
+                          | date                 |
+                          +----------------------+
+
+
+                          +----------------------+
+                          |    CONTACT_US        |
+                          +----------------------+
+                          | contact_id (PK)      |
+                          | name                 |
+                          | email                |
+                          | subject              |
+                          | message              |
+                          | created_at           |
+                          +----------------------+
